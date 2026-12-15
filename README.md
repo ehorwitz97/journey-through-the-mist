@@ -4,7 +4,7 @@ A personal activity tracker with a Ball Jar, customizable Bingo cards, and fores
 
 ## Download and install
 
-Open **Releases** and choose **v0.1.3 — Tester preview**. Under **Assets**, download **A Journey Through the Mist_0.1.3_x64-setup.exe**, run it, and open **A Journey Through the Mist** from Start.
+Open **Releases** and choose **v0.1.3 — Tester preview**. Under **Assets**, download **Journey-Through-the-Mist-Windows-Setup.exe**, run it, and open **A Journey Through the Mist** from Start.
 
 This preview supports Windows x64. The installer is unsigned, so Windows may show a publisher or SmartScreen warning. If WebView2 is missing, setup may need an internet connection to install it. The app works offline afterward.
 
